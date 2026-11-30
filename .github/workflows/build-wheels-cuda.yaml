@@ -79,7 +79,7 @@ jobs:
           cache: 'pip'
 
       - name: Setup Mamba
-        uses: conda-incubator/setup-miniconda@v4.0.1
+        uses: conda-incubator/setup-miniconda@v4.1.0
         with:
           activate-environment: "llamacpp"
           python-version: ${{ matrix.pyver }}
